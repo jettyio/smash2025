@@ -2,4 +2,4 @@
 title = 'Gallery'
 +++
 
-{{< gallery2025 />}}
+{{< gallery />}}
